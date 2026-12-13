@@ -1,0 +1,16 @@
+Repertory is a notebook for working through filmographies. Pick a director, actor, writer, cinematographer or composer, and tick off their films as you see them.
+
+<ul>
+<li>Track people in the roles you care about: director, actor, writer, cinematographer, composer, producer or editor. Someone can be on your list once per role, each with its own progress.</li>
+<li>See every film in order, grouped by decade, with how far through you are.</li>
+<li>Tick a film once and it counts on every list it's in.</li>
+<li>Choose what counts: show or hide shorts, TV, documentaries, appearances as self and minor roles, for all lists or just one.</li>
+<li>Unreleased films show with their due dates, and count once they're out.</li>
+<li>Where to watch: streaming, rental and purchase options for your country.</li>
+<li>Back up your list to a file and restore it on another phone.</li>
+<li>Light and dark themes.</li>
+</ul>
+
+No accounts, no ads, no tracking. Your list is kept on your phone and never sent anywhere. The app only connects to TMDB, to fetch film and person details and images.
+
+Film data comes from TMDB. This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB. Availability data comes from JustWatch, via TMDB.

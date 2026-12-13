@@ -181,7 +181,7 @@ All in one place in code (`data/FilmFilters.kt`) and used everywhere a count or 
 
 **F-Droid**
 - Public repo, FOSS licence, builds from source with FOSS toolchain
-- Fastlane metadata structure in repo (`fastlane/metadata/android/en-GB/`) for listing text and screenshots
+- Fastlane metadata structure in repo (`fastlane/metadata/android/en-US/`) for listing text and screenshots. en-US because it's F-Droid's fallback locale; the text itself stays in British English
 - Expect the NonFreeNet anti-feature label because the app depends on TMDB. This is fine.
 - Reproducible builds are a bonus, not required to start
 
